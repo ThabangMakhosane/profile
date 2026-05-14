@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                background-color: #333;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: 'poppins',
+                sans-serif;
+            }
+            .container{
+                height: 300px;
+                width: 200px;
+                background-color: #222;
+                border: 1px solid #ecb605;
+                border-radius: 5px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            h3,h4{
+                color: #ecb605;
+            }
+            .circle{
+                margin: 7px auto;
+                height: 50px;
+                width: 50px;
+                border: 5px solid #ecb605;
+                border-top: 5px solid transparent;
+                border-top-color: #06fc58;
+                border-radius: 50%;
+                animation: animate 1s linear infinite;
+            }
+            @keyframes animate{
+                0%{
+                    transform: rotate(0deg);
+                }
+                100%{
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h4>LOADING</h4>
+                <h3>ANIMATION</h3>
+                 <div class="circle"></div>
+            </div>
+        </div>
+    </body>
+</html>
